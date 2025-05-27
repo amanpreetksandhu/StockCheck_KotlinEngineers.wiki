@@ -104,8 +104,19 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 
 ---
 
-## Meeting Minutes Template
+## Meeting Minutes Template (Amanpreet)
 
-1. *What have I contributed since the last time we met?*  
-2. *What will I contribute before the next time we meet?*  
-3. *What am I stuck with that the team can help me with?*
+1. What have I contributed since the last time we met?
+I arranged a meeting for the team to talk about the project. I also helped write the project proposal and started designing some of the app’s pages.
+
+2. What will I contribute before the next time we meet?
+I will work on adding the login feature for user authentication. I’ll also help the team with the signup part to make sure everything works well.
+
+3. What am I stuck with that the team can help me with?
+I need some help with designing a few parts of the app’s user interface. It would be great if someone could help with the layout and design ideas.
+
+## Meeting Minutes Template (Leonardo)
+
+1. What have I contributed since the last time we met? 
+2. What will I contribute before the next time we meet? 
+3. What am I stuck with that the team can help me with?
