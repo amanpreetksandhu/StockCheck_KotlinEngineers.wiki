@@ -119,6 +119,11 @@ I need some help with designing a few parts of the app’s user interface. It wo
 
 ## Meeting Minutes Template (Leonardo)
 
-1. What have I contributed since the last time we met? 
-2. What will I contribute before the next time we meet? 
-3. What am I stuck with that the team can help me with?
+1.What have I contributed since the last time we met?
+I set up the workflow and helped define the main development priorities.
+
+2.What will I contribute before the next time we meet?
+I’ll work on designing the UI and planning the user flow.
+
+3.What am I stuck with that the team can help me with?
+I need help with how to add the AI feature to our system.
