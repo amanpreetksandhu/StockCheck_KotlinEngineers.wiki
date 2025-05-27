@@ -2,8 +2,10 @@ Welcome to the StockCheck_KotlinEngineers wiki!
 
 # Project Proposal – CSTP 2205
 
-*Project Name*: StockCheck  
-*GitHub Repo*: https://github.com/amanpreetksandhu/StockCheck_KotlinEngineers  
+Project Name: StockCheck  
+Group Memebers: Amanpreet Kaur, Leonardo Pires 
+GitHub Repo: https://github.com/amanpreetksandhu/StockCheck_KotlinEngineers  
+
 
 ---
 
