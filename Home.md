@@ -1,0 +1,111 @@
+Welcome to the StockCheck_KotlinEngineers wiki!
+
+# Project Proposal – CSTP 2205
+
+*Project Name*: StockCheck  
+*GitHub Repo*: https://github.com/amanpreetksandhu/StockCheck_KotlinEngineers  
+
+---
+
+## Project Scope
+
+### Purpose  
+The purpose of this project is to:
+- Learn full-stack Android application development.
+- Collaborate effectively using agile methodologies and Git.
+- Study database and web service implementation.
+- Solve real-world problems through a scalable inventory management solution.
+
+### Project Description  
+StockCheck is a mobile application designed to help businesses manage inventory and store locations efficiently. This app is for all types of businesses, small or large, and lets users keep track of products, stores, and stock levels in one place. Using AI predictions, it will alert the user to stock up on a particular inventory based on current trends.
+
+The app includes:
+- User authentication via employee ID.
+- Store location management (address, manager contact info).
+- Inventory management (items, quantity, price, warehouse location, etc.).
+- Search functionality.
+- AI-Powered Inventory Recommendations (future feature).
+
+---
+
+## Implementation Overview
+
+### Database Design  
+We will use *MongoDB* to store and manage structured documents for store locations and inventory items.
+
+#### Collections:
+- *Users*  
+  - employeeID, name, password (hashed)
+- *Stores*  
+  - storeID, address, managerName, email, phone
+- *Inventory*  
+  - itemID, name, status, category, quantity, price, warehouseID, aisle, imageURL, storeID (FK)
+
+---
+
+### Web Service (Backend API)
+We will use *Node.js with Express* to implement a RESTful API that connects the Android frontend to the database.
+
+#### API Endpoints:
+
+| Endpoint         | Method | Description                       |
+|------------------|--------|-----------------------------------|
+| /auth/signup     | POST   | Create new user                   |
+| /auth/login      | POST   | Authenticate user                 |
+| /stores/         | GET    | Fetch all stores                  |
+| /stores/:id      | PUT    | Update store info                 |
+| /inventory/      | GET    | Fetch inventory list              |
+| /inventory/:id   | PATCH  | Update inventory item             |
+| /inventory/      | POST   | Add new inventory item            |
+| /inventory/:id   # | DELETE | Remove inventory item             |
+
+
+---
+
+## Tools & Configuration Management
+
+| Tool                | Purpose                                      |
+|---------------------|----------------------------------------------|
+| *MongoDB*           | NoSQL database to store inventory and users  |
+| *Node.js + Express* | Backend server + API                         |
+| *Postman*           | API testing tool                             |
+| *Git + GitHub*      | Version control and team collaboration       |
+---
+
+## Sprints
+
+### Sprint 1
+
+| User Story                                   | Person Responsible | Weight |
+|----------------------------------------------|--------------------|--------|
+| User Signup with Employee ID, Name, Password | Leonardo           | 4      |
+| User Login with Employee ID, Password        | Amanpreet          | 3      |
+| View list of Store Locations                 | Sammuel            | 3      |
+
+---
+
+### Sprint 2
+
+| User Story                                     | Person Responsible  | Weight |
+|------------------------------------------------|---------------------|--------|
+| Add/Update/Delete Store & Inventory Info (CRUD)| Leonardo            | 3      |
+| View the list of Store & Inventory             | Amanpreet           | 4      |
+| Search Feature                                 | Sammuel             | 3      |
+
+---
+
+### Sprint 3
+
+| User Story                                          | Person Responsible  | Weight |
+|-----------------------------------------------------|---------------------|--------|
+| AI-Powered Inventory Suggestions                    | Sammuel             | 4      |
+| Add/Edit/Delete Inventory Items                     | Amanpreet           | 3      |
+| Connect and display inventory from backend API      | Leonardo            | 3      |
+
+---
+
+## Meeting Minutes Template
+
+1. *What have I contributed since the last time we met?*  
+2. *What will I contribute before the next time we meet?*  
+3. *What am I stuck with that the team can help me with?*
