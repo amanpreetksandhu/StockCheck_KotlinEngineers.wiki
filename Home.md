@@ -80,8 +80,8 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 
 | User Story                                   | Person Responsible | Weight |
 |----------------------------------------------|--------------------|--------|
-| User Signup with Employee ID, Name, Password | Leonardo           | 4      |
-| User Login with Employee ID, Password        | Amanpreet          | 3      |
+| User Signup with Employee ID, Name, Password | Amanpreet          | 4      |
+| User Login with Employee ID, Password        | Leonardo           | 3      |
 | View list of Store Locations                 | Sammuel            | 3      |
 
 ---
@@ -106,7 +106,7 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 
 ---
 
-## Meeting Minutes Template (Amanpreet)
+## Meeting Minutes Template (Amanpreet) May 27, 2025
 
 1. What have I contributed since the last time we met?
 
@@ -133,3 +133,21 @@ I’ll work on designing the UI and planning the user flow.
 3.What am I stuck with that the team can help me with?
 
 I need help with how to add the AI feature to our system.
+
+
+
+## Meeting Minutes Template (Amanpreet) June 3, 2025
+
+1. What have I contributed since the last time we met?
+
+I completed the full authentication flow, including both signup and login functionalities, on both the backend and frontend. This includes user input handling, API integration, UI updates, and navigation between screens.
+
+2. What will I contribute before the next time we meet?
+
+I will begin working on the Warehouse module, focusing on implementing full CRUD functionality—creating, reading, updating, and deleting warehouse records in the system.
+
+
+3. What am I stuck with that the team can help me with?
+
+I’m not currently facing any blockers, but I’d appreciate feedback on the authentication implementation and any suggestions before I move forward with the Warehouse CRUD.
+
