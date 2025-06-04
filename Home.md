@@ -82,7 +82,7 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 |----------------------------------------------|--------------------|--------|
 | User Signup with Employee ID, Name, Password | Amanpreet          | 4      |
 | UI design and mockup navigation              | Leonardo           | 3      |
-| View list of Store Locations                 | Sammuel            | 3      |
+| User login with Employee ID and password     | Sammuel (Amanpreet)| 3      |
 
 ---
 
