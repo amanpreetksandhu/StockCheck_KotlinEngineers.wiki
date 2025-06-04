@@ -81,7 +81,7 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 | User Story                                   | Person Responsible | Weight |
 |----------------------------------------------|--------------------|--------|
 | User Signup with Employee ID, Name, Password | Amanpreet          | 4      |
-| User Login with Employee ID, Password        | Leonardo           | 3      |
+| UI design and mockup navigation              | Leonardo           | 3      |
 | View list of Store Locations                 | Sammuel            | 3      |
 
 ---
