@@ -165,3 +165,29 @@ I plan to develop a mockup navigation layout based on the Figma design, aligning
 3. What am I stuck with that the team can help me with?
 
 I would appreciate support in selecting the most user-friendly UI approach and guidance on how to refine and polish the design for a more professional look.
+
+
+## Meeting Minutes Template (Amanpreet) June 10, 2025
+
+
+
+
+
+
+
+
+
+
+## Meeting Minutes Template (Leonardo) 
+
+1. What have I contributed since the last time we met?
+
+I completed the mockup navigation, defined the user flow across the app, and finalized the initial colour theme and UI structure for the client side.
+
+2. What will I contribute before our next time we meet?
+
+I will begin implementing the CRUD functionality for Sprint 2, focusing on store and product management to support the complete inventory system.
+
+3. What am I stuck with that the team can help me with?
+
+I’d appreciate feedback on whether additional elements or components are needed across the current screens to improve usability or user experience.
