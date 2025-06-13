@@ -80,9 +80,9 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 
 | User Story                                   | Person Responsible | Weight |
 |----------------------------------------------|--------------------|--------|
-| User Signup with Employee ID, Name, Password | Amanpreet          | 4      |
-| UI design and mockup navigation              | Leonardo           | 3      |
-| User login with Employee ID and password     | Sammuel (Amanpreet)| 3      |
+| User Authetication                           | Amanpreet          | 3      |
+| CRUD Locations (all details of locations)    | Amanpreet          | 3      |
+| CRUD Inventories (all details of Inventories)| Leonardo           | 4      |
 
 ---
 
@@ -90,9 +90,9 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 
 | User Story                                     | Person Responsible  | Weight |
 |------------------------------------------------|---------------------|--------|
-| Add/Update/Delete Store & Inventory Info (CRUD)| Leonardo            | 3      |
-| View the list of Store & Inventory             | Amanpreet           | 4      |
-| Search Feature                                 | Sammuel             | 3      |
+| Search Inventory details                       | Amanpreet           | 3      |
+| Search Locations details.                      | Leonardo            | 3      |
+| Stock Alerts.                                  | Leonardo            | 4      |
 
 ---
 
@@ -100,9 +100,6 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 
 | User Story                                          | Person Responsible  | Weight |
 |-----------------------------------------------------|---------------------|--------|
-| AI-Powered Inventory Suggestions                    | Sammuel             | 4      |
-| Add/Edit/Delete Inventory Items                     | Amanpreet           | 3      |
-| Connect and display inventory from backend API      | Leonardo            | 3      |
 
 ---
 
