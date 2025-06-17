@@ -91,8 +91,8 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 | User Story                                     | Person Responsible  | Weight |
 |------------------------------------------------|---------------------|--------|
 | Search Inventory details                       | Amanpreet           | 3      |
-| Search Locations details.                      | Leonardo            | 3      |
-| Stock Alerts.                                  | Leonardo            | 4      |
+| Search Locations details                       | Leonardo            | 3      |
+| Stock Alerts                                   | Leonardo            | 4      |
 
 ---
 
