@@ -63,11 +63,11 @@ I would appreciate support in selecting the most user-friendly UI approach and g
 
 1. What have I contributed since the last time we met?
 
-I have completed sprint 1 which included frontend and backend authentication. I also finished the full backend CRUD for warehouse locations.
+I have completed sprint 1 which included frontend and backend authentication.
 
 2. What will I contribute before our next time we meet?
 
-I will be working on the frontend CRUD functionality for the Locations section.
+I will be working on the frontend and backend CRUD functionality for the Locations section.
 
 3. What am I stuck with that the team can help me with?
 
@@ -88,7 +88,17 @@ I will begin implementing the CRUD functionality for Sprint 1, focusing on store
 I’d appreciate feedback on whether additional elements or components are needed across the current screens to improve usability or user experience.
 
 ## Meeting Minutes (Amanpreet) June 17, 2025
+1. What have I contributed since the last time we met?
 
+I have finished the full backend CRUD for store locations and currently working on the frontend crud and UI of locations pages.
+
+2. What will I contribute before our next time we meet?
+
+I will be finishing frontend CRUD functionality + UI for locations.
+
+3. What am I stuck with that the team can help me with?
+
+I would appreciate some help with successful theme integration before next week.
 
 ## Meeting Minutes (Leonardo) 
 
