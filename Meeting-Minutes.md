@@ -81,8 +81,27 @@ I completed the mockup navigation, defined the user flow across the app, and fin
 
 2. What will I contribute before our next time we meet?
 
-I will begin implementing the CRUD functionality for Sprint 2, focusing on store and product management to support the complete inventory system.
+I will begin implementing the CRUD functionality for Sprint 1, focusing on store and product management to support the complete inventory system.
 
 3. What am I stuck with that the team can help me with?
 
 I’d appreciate feedback on whether additional elements or components are needed across the current screens to improve usability or user experience.
+
+## Meeting Minutes (Amanpreet) June 17, 2025
+
+
+## Meeting Minutes (Leonardo) 
+
+1. What have I contributed since the last time we met?
+
+I implemented the UI and full CRUD functionality for the Inventory tab, allowing users to create, update, and delete inventory items within the app.
+
+2. What will I contribute before our next time we meet?
+
+I plan to improve the overall UI/UX of the Inventory tab, enhance the item detail display, and implement proper integration with our database. I’ll also work on adding search and filter features to improve usability.
+
+3. What am I stuck with that the team can help me with?
+
+We’re having some minor conflicts around folder structure and naming conventions. It would help to agree on a clear, consistent structure so we can maximize reusability and keep things organized.
+
+
