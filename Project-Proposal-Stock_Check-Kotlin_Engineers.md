@@ -68,7 +68,7 @@ The app includes:
 | User Story                                          | Person Responsible  | Weight |
 |-----------------------------------------------------|---------------------|--------|
 | Search Locations (including any details)            | Amanpreet           | 3      |
-| Search Inventories (including any details)          | Amanpreet           | 3      |
+| Search Inventories (including any details)          | Leonardo            | 3      |
 | User logout & keep the default user signed in       | Amanpreet           | 3      |
 ---
 
