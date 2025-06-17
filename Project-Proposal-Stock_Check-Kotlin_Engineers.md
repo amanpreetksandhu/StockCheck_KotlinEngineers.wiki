@@ -30,36 +30,15 @@ The app includes:
 
 ---
 
-## Implementation Overview
+## Tools and Configuration Management
 
 ### Database Design  
 We will use *MongoDB* to store and manage structured documents for store locations and inventory items.
 
-#### Collections:
-- *Users*  
-  - employeeID, name, password (hashed)
-- *Stores*  
-  - storeID, address, managerName, email, phone
-- *Inventory*  
-  - itemID, name, status, category, quantity, price, warehouseID, aisle, imageURL, storeID (FK)
-
----
 
 ### Web Service (Backend API)
-We will use *Node.js with Express* to implement a RESTful API that connects the Android frontend to the database.
+We will use Node.js with Express to implement a RESTful API that connects the Android frontend to the database.
 
-#### API Endpoints:
-
-| Endpoint         | Method | Description                       |
-|------------------|--------|-----------------------------------|
-| /auth/signup     | POST   | Create new user                   |
-| /auth/login      | POST   | Authenticate user                 |
-| /stores/         | GET    | Fetch all stores                  |
-| /stores/:id      | PUT    | Update store info                 |
-| /inventory/      | GET    | Fetch inventory list              |
-| /inventory/:id   | PATCH  | Update inventory item             |
-| /inventory/      | POST   | Add new inventory item            |
-| /inventory/:id   # | DELETE | Remove inventory item             |
 
 
 ---
