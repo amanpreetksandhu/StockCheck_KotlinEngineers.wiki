@@ -1,4 +1,4 @@
-## Meeting Minutes Template (Amanpreet) May 27, 2025
+## Meeting Minutes (Amanpreet) May 27, 2025
 
 1. What have I contributed since the last time we met?
 
@@ -12,7 +12,7 @@ I will work on adding the login feature for user authentication. I’ll also hel
 
 I need some help with designing a few parts of the app’s user interface. It would be great if someone could help with the layout and design ideas.
 
-## Meeting Minutes Template (Leonardo)
+## Meeting Minutes (Leonardo)
 
 1.What have I contributed since the last time we met?
 
@@ -28,7 +28,7 @@ I need help with how to add the AI feature to our system.
 
 
 
-## Meeting Minutes Template (Amanpreet) June 3, 2025
+## Meeting Minutes  (Amanpreet) June 3, 2025
 
 1. What have I contributed since the last time we met?
 
@@ -44,7 +44,7 @@ I will begin working on the Warehouse module, focusing on implementing full CRUD
 I’m not currently facing any blockers, but I’d appreciate feedback on the authentication implementation and any suggestions before I move forward with the Warehouse CRUD.
 
 
-## Meeting Minutes Template (Leonardo)
+## Meeting Minutes (Leonardo)
 
 1. What have I contributed since the last time we met?
 
@@ -59,7 +59,7 @@ I plan to develop a mockup navigation layout based on the Figma design, aligning
 I would appreciate support in selecting the most user-friendly UI approach and guidance on how to refine and polish the design for a more professional look.
 
 
-## Meeting Minutes Template (Amanpreet) June 10, 2025
+## Meeting Minutes (Amanpreet) June 10, 2025
 
 1. What have I contributed since the last time we met?
 
@@ -73,7 +73,7 @@ I will be working on the frontend CRUD functionality for the Locations section.
 
 I would appreciate some help with UI ideas and design for the Inventory Suggestions part of the app.
 
-## Meeting Minutes Template (Leonardo) 
+## Meeting Minutes (Leonardo) 
 
 1. What have I contributed since the last time we met?
 
