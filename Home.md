@@ -81,8 +81,8 @@ We will use *Node.js with Express* to implement a RESTful API that connects the 
 | User Story                                   | Person Responsible | Weight |
 |----------------------------------------------|--------------------|--------|
 | User Authetication                           | Amanpreet          | 3      |
-| CRUD Locations (all details of locations)    | Amanpreet          | 3      |
-| CRUD Inventories (all details of Inventories)| Leonardo           | 4      |
+| CRUD Locations                               | Amanpreet          | 3      |
+| CRUD Inventories                             | Leonardo           | 4      |
 
 ---
 
