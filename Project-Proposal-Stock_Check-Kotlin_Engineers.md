@@ -30,19 +30,6 @@ The app includes:
 
 ---
 
-## Tools and Configuration Management
-
-### Database Design  
-We will use *MongoDB* to store and manage structured documents for store locations and inventory items.
-
-
-### Web Service (Backend API)
-We will use Node.js with Express to implement a RESTful API that connects the Android frontend to the database.
-
-
-
----
-
 ## Tools & Configuration Management
 
 | Tool                | Purpose                                      |
@@ -51,6 +38,7 @@ We will use Node.js with Express to implement a RESTful API that connects the An
 | *Node.js + Express* | Backend server + API                         |
 | *Postman*           | API testing tool                             |
 | *Git + GitHub*      | Version control and team collaboration       |
+| *Android Studio*    | Frontend Developmetn                         |
 ---
 
 ## Sprints
@@ -59,8 +47,8 @@ We will use Node.js with Express to implement a RESTful API that connects the An
 
 | User Story                                   | Person Responsible | Weight |
 |----------------------------------------------|--------------------|--------|
-| User Authetication                           | Amanpreet          | 3      |
-| CRUD Locations                               | Amanpreet          | 3      |
+| User Signin                                  | Amanpreet          | 3      |
+| User Signup                                  | Amanpreet          | 3      |
 | CRUD Inventories                             | Leonardo           | 4      |
 
 ---
@@ -69,8 +57,8 @@ We will use Node.js with Express to implement a RESTful API that connects the An
 
 | User Story                                     | Person Responsible  | Weight |
 |------------------------------------------------|---------------------|--------|
-| Search Inventory details                       | Amanpreet           | 3      |
-| Search Locations details                       | Leonardo            | 3      |
+| CRUD Locations                                 | Amanpreet           | 3      |
+| Add Inventory image & details                  | Leonardo            | 3      |
 | Stock Alerts                                   | Leonardo            | 4      |
 
 ---
@@ -79,7 +67,9 @@ We will use Node.js with Express to implement a RESTful API that connects the An
 
 | User Story                                          | Person Responsible  | Weight |
 |-----------------------------------------------------|---------------------|--------|
-
+| Search Locations (including any details)            | Amanpreet           | 3      |
+| Search Inventories (including any details)          | Amanpreet           | 3      |
+| User logout & keep the default user signed in       | Amanpreet           | 3      |
 ---
 
 
