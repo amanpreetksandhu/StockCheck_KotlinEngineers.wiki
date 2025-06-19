@@ -7,7 +7,7 @@
 * Button for Sign Up
 * Navigation Link to Login page
 
-2.Logic
+2. Logic
 On sign-up button click:
 * Validate all fields are filled
 * Save user data to MongoDB database
@@ -26,7 +26,7 @@ As a returning employee, I want to log in using my employee ID and password so I
 * Button for Login
 * Navigation Link to Sigup page if the user is new
 
-2.Logic
+2. Logic
 On login button click: 
 * Validate all fields are filled
 * Compare with entered values
