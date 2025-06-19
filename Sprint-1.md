@@ -28,8 +28,9 @@ As a returning employee, I want to log in using my employee ID and password so I
 On login button click: 
 * Validate all fields are filled
 * Compare with entered values
-* If matched, send the user to home(location screen)
+* If matched, send the user to home(inventory screen)
 * If not matched, show error message
+
 **Wireframes: **
 
 ![image](https://github.com/user-attachments/assets/599d0aab-040b-4667-a8ae-9b7a0edde461)
