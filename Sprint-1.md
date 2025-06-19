@@ -14,8 +14,6 @@ On sign-up button click:
 * Direct to Home screen
 
 
-**Wireframes: **
-
 ### User Story 2: User Login
 **Brief Description: **
 As a returning employee, I want to log in using my employee ID and password so I can securely access my account and see the locations page at first.
