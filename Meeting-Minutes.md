@@ -27,6 +27,7 @@ I’ll work on designing the UI and planning the user flow.
 I need help with how to add the AI feature to our system.
 
 
+
 ## Meeting Minutes  (Amanpreet) June 3, 2025
 
 1. What have I contributed since the last time we met?
