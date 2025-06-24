@@ -116,7 +116,17 @@ We’re having some minor conflicts around folder structure and naming conventio
 
 
 ## Meeting Minutes (Amanpreet) June 24, 2025
+1. What have I contributed since the last time we met?
 
+I have finished the full frontend CRUD functionality for store locations and currently working on the frontend styling of location pages like on add, edit pages.
+
+2. What will I contribute before our next time we meet?
+
+I will be finishing frontend styling for location pages(add and edit location pages) plus I will be making location details page which details of location and all the inventories exists in that warehouse, technically I will be fetching the inventory list for that location based on location id.
+
+3. What am I stuck with that the team can help me with?
+
+I would appreciate some help with successful nice color integration before next week.
 
 ## Meeting Minutes (Leonardo) 
 
