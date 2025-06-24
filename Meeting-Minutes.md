@@ -27,7 +27,6 @@ I’ll work on designing the UI and planning the user flow.
 I need help with how to add the AI feature to our system.
 
 
-
 ## Meeting Minutes  (Amanpreet) June 3, 2025
 
 1. What have I contributed since the last time we met?
@@ -38,11 +37,9 @@ I completed the full authentication flow, including both signup and login functi
 
 I will begin working on the Warehouse module, focusing on implementing full CRUD functionality—creating, reading, updating, and deleting warehouse records in the system.
 
-
 3. What am I stuck with that the team can help me with?
 
 I’m not currently facing any blockers, but I’d appreciate feedback on the authentication implementation and any suggestions before I move forward with the Warehouse CRUD.
-
 
 ## Meeting Minutes (Leonardo)
 
@@ -87,7 +84,9 @@ I will begin implementing the CRUD functionality for Sprint 1, focusing on store
 
 I’d appreciate feedback on whether additional elements or components are needed across the current screens to improve usability or user experience.
 
+
 ## Meeting Minutes (Amanpreet) June 17, 2025
+
 1. What have I contributed since the last time we met?
 
 I have finished the full backend CRUD for store locations and currently working on the frontend crud and UI of locations pages.
@@ -113,5 +112,26 @@ I plan to improve the overall UI/UX of the Inventory tab, enhance the item detai
 3. What am I stuck with that the team can help me with?
 
 We’re having some minor conflicts around folder structure and naming conventions. It would help to agree on a clear, consistent structure so we can maximize reusability and keep things organized.
+
+
+## Meeting Minutes (Amanpreet) June 24, 2025
+
+
+## Meeting Minutes (Leonardo) 
+
+1. What have I contributed since the last time we met?
+
+I resolved the conflict regarding naming conventions and folder structure through discussion with my partner. We agreed on a consistent approach and I’ve started implementing the theme colours and UI design patterns based on that.
+
+2. What will I contribute before our next time we meet?
+
+I plan to complete the new UI and theme implementation and begin working on the core functionalities assigned for Sprint 2.
+
+3. What am I stuck with that the team can help me with?
+
+At the moment, everything is going smoothly. Workflow and communication within the team have been effective.
+
+
+
 
 
