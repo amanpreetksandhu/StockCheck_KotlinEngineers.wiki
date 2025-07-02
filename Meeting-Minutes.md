@@ -156,7 +156,19 @@ I will finish with location details page plus start working on the search featur
 
 I would appreciate some help with help on the navigation to location details page which is slightly different that other navigation as i am navigating while using location id.
 
+## Meeting Minutes (Leonardo) 
 
+1. What have I contributed since the last time we met?
+
+I began refactoring the files and folder structure to integrate database communication while still following our agreed naming convention. I also started working on the new UI style and theme.
+
+2. What will I contribute before our next time we meet?
+
+For Sprint 2, I’m working on adding inventory images and item details, as well as implementing stock alerts. My goal is to have these functionalities ready to use and fully integrated.
+
+3. What am I stuck with that the team can help me with?
+
+I’m running into a few issues with database communication and how it interacts with UI rendering. I could use an extra set of eyes to help me figure out where things might be going wrong and what the best approach is moving forward.
 
 
 
