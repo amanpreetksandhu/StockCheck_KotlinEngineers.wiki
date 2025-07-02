@@ -142,6 +142,17 @@ I plan to complete the new UI and theme implementation and begin working on the 
 
 At the moment, everything is going smoothly. Workflow and communication within the team have been effective.
 
+## Meeting Minutes (Amanpreet) July 01, 2025
+
+What have I contributed since the last time we met?
+I have finished frontend styling for location pages(add and edit location pages) plus I am currently struglling with location details page which will be showing details of location and all the inventories exists in that warehouse, technically I need to fetch the inventory list for that location based on location id where I am still working.
+
+What will I contribute before our next time we meet?
+I will finish with location details page plus start working on the search feature on the location screen.
+
+What am I stuck with that the team can help me with?
+I would appreciate some help with help on the navigation to location details page which is slightly different that other navigation as i am navigating while using location id.
+
 
 
 
