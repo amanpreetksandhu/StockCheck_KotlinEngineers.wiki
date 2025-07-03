@@ -1,4 +1,4 @@
-### User Story 1: User Signup
+## User Story 1: User Signup
 **Brief Description**: As a new employee, I want to sign up using my first name, last name, employee ID, and password, so that I can create an account and access the app features.
 
 **Technical Description: **
@@ -14,7 +14,7 @@ On sign-up button click:
 * Direct to Home screen
 
 
-### User Story 2: User Login
+## User Story 2: User Login
 **Brief Description: **
 As a returning employee, I want to log in using my employee ID and password so I can securely access my account and see the locations page at first.
 
@@ -36,7 +36,7 @@ On login button click:
 ![image](https://github.com/user-attachments/assets/599d0aab-040b-4667-a8ae-9b7a0edde461)
 
 
-### User Story 3: CRUD - Inventory
+## User Story 3: CRUD - Inventory
 
 As a user of the StockCheck app, I want to be able to view, add, edit, and delete inventory items from the Inventory tab, so I can easily manage my stock in real time and keep the inventory information up to date.
 
