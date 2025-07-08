@@ -170,5 +170,22 @@ For Sprint 2, I’m working on adding inventory images and item details, as well
 
 I’m running into a few issues with database communication and how it interacts with UI rendering. I could use an extra set of eyes to help me figure out where things might be going wrong and what the best approach is moving forward.
 
+## Meeting Minutes (Amanpreet) July 08, 2025
+
+## Meeting Minutes (Leonardo) 
+
+1. What have I contributed since the last time we met?
+
+Completed the UI transition to the new layout; Implemented the Item Details screen (includes full info + reference image) and started implementing the notification system for inventory updates
+
+2. What will I contribute before our next time we meet?
+
+Fine-tune the UI and stock status; Polish the notification alerts (timing, formatting, triggers) and implement a search/filtering feature for inventory items
+
+
+3. What am I stuck with that the team can help me with?
+
+Nothing to be stuck with, communication with my partner is working just fine, workflow is as productive as it could be.
+
 
 
