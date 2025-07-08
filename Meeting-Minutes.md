@@ -172,6 +172,20 @@ I’m running into a few issues with database communication and how it interacts
 
 ## Meeting Minutes (Amanpreet) July 08, 2025
 
+1. What have I contributed since the last time we met?
+* Implemented navigation to the Location Details page using the location ID.
+* Displayed key location information on the Location Details page (location name, address, contact information).
+* Began work on the search functionality on the Location screen.
+* Pending: Inventory list for the Location Details page, awaiting backend support.
+
+2. What will I contribute before our next time we meet?
+* Complete the search feature on the Location screen.
+* Integrate the inventory list into the Location Details page if the backend is ready.
+* If the backend is still in progress, I’ll help the team with implementing the inventory backend before working on the inventory UI.
+
+3. What am I stuck with that the team can help me with?
+I would appreciate it if the inventory backend functionality could be completed soon, as it’s essential for rendering the inventory list on the Location Details page.
+
 ## Meeting Minutes (Leonardo) 
 
 1. What have I contributed since the last time we met?
