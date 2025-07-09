@@ -57,7 +57,7 @@ The app includes:
 
 | User Story                                     | Person Responsible  | Weight |
 |------------------------------------------------|---------------------|--------|
-| CRUD Locations                                 | Amanpreet           | 3      |
+| CRUD Locations, Location details screen.       | Amanpreet           | 3      |
 | Add Inventory image & details                  | Leonardo            | 3      |
 | Stock Alerts                                   | Leonardo            | 4      |
 
@@ -67,8 +67,8 @@ The app includes:
 
 | User Story                                          | Person Responsible  | Weight |
 |-----------------------------------------------------|---------------------|--------|
-| Search Locations (including any details)            | Amanpreet           | 3      |
-| Search Inventories (including any details)          | Leonardo            | 3      |
+| Search Locations (by location name)                 | Amanpreet           | 3      |
+| Search Inventories (by name and category)           | Leonardo            | 3      |
 | User logout & keep the default user signed in       | Amanpreet           | 3      |
 ---
 
