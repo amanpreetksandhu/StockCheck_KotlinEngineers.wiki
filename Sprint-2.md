@@ -5,7 +5,8 @@ Technical Description:
 
 Wireframe:
 
-<img width="1800" height="800" alt="image" src="https://github.com/user-attachments/assets/3c27fcd0-aba5-430d-9323-fcbd97aaf499" />
+<img width="1487" height="674" alt="image" src="https://github.com/user-attachments/assets/995645c1-eed6-4081-8ce9-7661cf17abfd" />
+
 
 
 
