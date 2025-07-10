@@ -5,6 +5,9 @@ Technical Description:
 
 Wireframe:
 
+<img width="1353" height="858" alt="image" src="https://github.com/user-attachments/assets/bdcc558b-ed87-4e1a-9838-e2627872964b" />
+
+
 ## User Story 2: Add Inventory image & details
 ### Brief Description: 
 As a user of the StockCheck app, I want to see an image of my product along with a summary of all its details in one place, so I can access everything I need quickly and communicate more effectively.
