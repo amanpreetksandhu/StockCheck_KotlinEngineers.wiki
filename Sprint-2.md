@@ -5,7 +5,8 @@ Technical Description:
 
 Wireframe:
 
-<img width="1353" height="858" alt="image" src="https://github.com/user-attachments/assets/bdcc558b-ed87-4e1a-9838-e2627872964b" />
+<img width="1800" height="800" alt="image" src="https://github.com/user-attachments/assets/3c27fcd0-aba5-430d-9323-fcbd97aaf499" />
+
 
 
 ## User Story 2: Add Inventory image & details
