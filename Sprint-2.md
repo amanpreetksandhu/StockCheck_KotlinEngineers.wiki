@@ -1,8 +1,8 @@
 ## User Story 1: CRUD Locations
-### Brief Description:
+### Brief Description: As a user, I want to be able to add, view, edit, and delete warehouse locations so that I can manage where inventory is stored.
 
-### Technical Description:
-
+### Technical Description: Implemeted a Location data class model, created backend API endpoints to support CRUD(create, read, update and delete) functions. Built frontend screens(list of all locations on the location screen, adding a new location screen, editing an existing location screen, deleting a location(using confirmation dialog box)), connecting frontend to backend using locationViewModel.
+ API 
 ### Wireframe:
 
 <img width="1080" height="501" alt="image" src="https://github.com/user-attachments/assets/174de2b1-794f-47a5-809c-6d94015fed45" />
