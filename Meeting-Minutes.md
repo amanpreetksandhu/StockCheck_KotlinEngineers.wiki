@@ -12,7 +12,7 @@ I will work on adding the login feature for user authentication. I’ll also hel
 
 I need some help with designing a few parts of the app’s user interface. It would be great if someone could help with the layout and design ideas.
 
-## Meeting Minutes (Leonardo)
+## Meeting Minutes (Leo)
 
 1. What have I contributed since the last time we met?
 
@@ -42,7 +42,7 @@ I will begin working on the Warehouse module, focusing on implementing full CRUD
 
 I’m not currently facing any blockers, but I’d appreciate feedback on the authentication implementation and any suggestions before I move forward with the Warehouse CRUD.
 
-## Meeting Minutes (Leonardo)
+## Meeting Minutes (Leo)
 
 1. What have I contributed since the last time we met?
 
@@ -71,7 +71,7 @@ I will be working on the frontend and backend CRUD functionality for the Locatio
 
 I would appreciate some help with UI ideas and design for the Inventory Suggestions part of the app.
 
-## Meeting Minutes (Leonardo) 
+## Meeting Minutes (Leo) 
 
 1. What have I contributed since the last time we met?
 
@@ -100,7 +100,7 @@ I will be finishing frontend CRUD functionality + UI for locations.
 
 I would appreciate some help with successful theme integration before next week.
 
-## Meeting Minutes (Leonardo) 
+## Meeting Minutes (Leo) 
 
 1. What have I contributed since the last time we met?
 
@@ -128,7 +128,7 @@ I will be finishing frontend styling for location pages(add and edit location pa
 
 I would appreciate some help with successful nice color integration before next week.
 
-## Meeting Minutes (Leonardo) 
+## Meeting Minutes (Leo) 
 
 1. What have I contributed since the last time we met?
 
@@ -156,7 +156,7 @@ I will finish with location details page plus start working on the search featur
 
 I would appreciate some help with help on the navigation to location details page which is slightly different that other navigation as i am navigating while using location id.
 
-## Meeting Minutes (Leonardo) 
+## Meeting Minutes (Leo) 
 
 1. What have I contributed since the last time we met?
 
@@ -185,7 +185,7 @@ I’m running into a few issues with database communication and how it interacts
 3. What am I stuck with that the team can help me with?
 I would appreciate it if the inventory backend functionality could be completed soon, as it’s essential for rendering the inventory list on the Location Details page.
 
-## Meeting Minutes (Leonardo) 
+## Meeting Minutes (Leo) 
 
 1. What have I contributed since the last time we met?
 
