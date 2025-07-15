@@ -195,7 +195,6 @@ Completed the UI transition to the new layout; Implemented the Item Details scre
 
 Fine-tune the UI and stock status; Polish the notification alerts (timing, formatting, triggers) and implement a search/filtering feature for inventory items
 
-
 3. What am I stuck with that the team can help me with?
 
 Nothing to be stuck with, communication with my partner is working just fine, workflow is as productive as it could be.
@@ -216,3 +215,15 @@ Nothing to be stuck with, communication with my partner is working just fine, wo
 There is definitely a need to clean code on some files for which I would appreciate the team support.
 
 ## Meeting Minutes (Leo)
+
+1. What have I contributed since the last time we met?
+
+I completed the full implementation of Sprint 2 functionalities, including the notification system and image provider for inventory items. I also finished fine-tuning UI standardization across the entire app to ensure a consistent user experience.
+
+2. What will I contribute before our next time we meet?
+
+I plan to fully implement Sprint 3 features, resolve existing bugs, polish previous enhancements and UX flows, and clean up any unused or redundant code.
+
+3. What am I stuck with that the team can help me with?
+
+At times, it’s unclear whether certain parts of the codebase are safe to modify. If the team could add more comments or guidelines in those areas, it would help support smoother and more independent development.
