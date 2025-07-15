@@ -201,4 +201,18 @@ Fine-tune the UI and stock status; Polish the notification alerts (timing, forma
 Nothing to be stuck with, communication with my partner is working just fine, workflow is as productive as it could be.
 
 
+## Meeting Minutes (Amanpreet) July 15, 2025
 
+1. What have I contributed since the last time we met?
+* Done Working on the delete confirmation dialog box to delete the location.
+* Finished bringing the Inventory list for the Location Details page on the ui
+* Currently have started working on the search functionality on the location page.
+
+2. What will I contribute before our next time we meet?
+* Integrate the search functionality on the location page the user will be able to pull up the location through search field.
+* Would bring the image on the inventory card just for better user experience.
+
+3. What am I stuck with that the team can help me with?
+There is definitely a need to clean code on some files for which I would appreciate the team support.
+
+## Meeting Minutes (Leo)
