@@ -217,17 +217,34 @@ There is definitely a need to clean code on some files for which I would appreci
 
 ## Meeting Minutes (Leo)
 
+1. What have I contributed since the last time we met?
+I completed the full implementation of Sprint 2 functionalities, including the notification system and image provider for inventory items. I also finished fine-tuning UI standardization across the entire app to ensure a consistent user experience.
+
+2. What will I contribute before our next time we meet?
+I plan to implement Sprint 3 features, resolve existing bugs, polish previous enhancements and UX flows, and clean up any unused or redundant code.
+
+3. What am I stuck with that the team can help me with?
+At times, it’s unclear whether certain parts of the codebase are safe to modify. If the team could add more comments or guidelines in those areas, it would help support smoother and more independent development.
+
 
 ## Meeting Minutes (Amanpreet) July 22, 2025
 
 1. What have I contributed since the last time we met?
 * Done Working on search location functionality.
-* Currently creating bottomBar for the app to give the user a way to logout.
+* Currently creating bottomBar for the app to give the user a way to log out.
 
 2. What will I contribute before our next time we meet?
-* Finish making the bottom bar and functionality to log the user out of app.
+* Finish making the bottom bar and functionality to log the user out of the app.
 
 3. What am I stuck with that the team can help me with?
 Need help from the team to organize the code a little better.
 
 ## Meeting Minutes (Leo)
+1. What have I contributed since the last time we met?
+Cleaned unused code, set basic structure for sprint 3 enhancements
+
+2. What will I contribute before our next time we meet?
+Fully implemented search/filter for inventory items (Sprint 3), and keep enhancing overall UI/UX
+
+3. What am I stuck with that the team can help me with?
+Nothing to report for now. Smooth progress thanks to great teamwork!
