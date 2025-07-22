@@ -200,7 +200,6 @@ Fine-tune the UI and stock status; Polish the notification alerts (timing, forma
 
 Nothing to be stuck with, communication with my partner is working just fine, workflow is as productive as it could be.
 
-
 ## Meeting Minutes (Amanpreet) July 15, 2025
 
 1. What have I contributed since the last time we met?
@@ -215,5 +214,20 @@ Nothing to be stuck with, communication with my partner is working just fine, wo
 
 3. What am I stuck with that the team can help me with?
 There is definitely a need to clean code on some files for which I would appreciate the team support.
+
+## Meeting Minutes (Leo)
+
+
+## Meeting Minutes (Amanpreet) July 22, 2025
+
+1. What have I contributed since the last time we met?
+* Done Working on search location functionality.
+* Currently creating bottomBar for the app to give the user a way to logout.
+
+2. What will I contribute before our next time we meet?
+* Finish making the bottom bar and functionality to log the user out of app.
+
+3. What am I stuck with that the team can help me with?
+Need help from the team to organize the code a little better.
 
 ## Meeting Minutes (Leo)
