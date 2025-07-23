@@ -69,7 +69,7 @@ The app includes:
 |-----------------------------------------------------|---------------------|--------|
 | Search Locations and Inventory (by location name)                 | Amanpreet           | 3      |
 | Notification for locations (by name)           | Leonardo            | 3      |
-| User logout & keep the default user signed in       | Amanpreet           | 4      |
+| User logout(Creating inside User profile page) & keep the default user signed in       | Amanpreet           | 4      |
 ---
 
 
