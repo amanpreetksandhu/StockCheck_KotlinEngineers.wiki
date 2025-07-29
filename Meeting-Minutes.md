@@ -248,3 +248,16 @@ Fully implemented search/filter for inventory items (Sprint 3), and keep enhanci
 
 3. What am I stuck with that the team can help me with?
 Nothing to report for now. Smooth progress thanks to great teamwork!
+
+
+## Meeting Minutes (Amanpreet) July 22, 2025
+
+1. What have I contributed since the last time we met?
+* Done Working on search inventory functionality and creating the user profile page.
+* Currently working on the Logout functionality.
+
+2. What will I contribute before our next time we meet?
+* Finish making the logout funcationality and user profile page.
+
+3. What am I stuck with that the team can help me with?
+Need some help with making decision on the UI parts of the user profile page.
