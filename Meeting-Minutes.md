@@ -260,4 +260,19 @@ Nothing to report for now. Smooth progress thanks to great teamwork!
 * Finish making the logout funcationality and user profile page.
 
 3. What am I stuck with that the team can help me with?
-Need some help with making decision on the UI parts of the user profile page.
+Need some help with making a decision on the UI parts of the user profile page.
+
+## Meeting Minutes (Leo)
+1. What have I contributed since the last time we met?
+
+Helped plan the final implementation steps for the project.
+
+2. What will I contribute before our next time we meet?
+
+Due to a change in planning, I’ll be extending the notification feature to support location updates, similar to how it works for inventory items.
+
+Support my partner with final decisions and polishing tasks leading up to the project presentation.
+
+3. What am I stuck with that the team can help me with?
+
+Clarifying and dividing roles and slide responsibilities for the final project presentation.
