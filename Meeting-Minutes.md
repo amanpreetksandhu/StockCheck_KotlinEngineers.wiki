@@ -250,7 +250,7 @@ Fully implemented search/filter for inventory items (Sprint 3), and keep enhanci
 Nothing to report for now. Smooth progress thanks to great teamwork!
 
 
-## Meeting Minutes (Amanpreet) July 22, 2025
+## Meeting Minutes (Amanpreet) July 29, 2025
 
 1. What have I contributed since the last time we met?
 * Done Working on search inventory functionality and creating the user profile page.
