@@ -278,6 +278,15 @@ Support my partner with final decisions and polishing tasks leading up to the pr
 Clarifying and dividing roles and slide responsibilities for the final project presentation.
 
 ## Meeting Minutes (Amanpreet) August 05, 2025
+1. What have I contributed since the last time we met?
+* Finished making the user logout functionality and dealt with all the bugs for logout it is good to go now.
+
+2. What will I contribute before our next time we meet?
+* I will be working on the user profile page with the help of team ideas.
+
+3. What am I stuck with that the team can help me with?
+Discussion is going on for having a better UI on user profile page.
+
 
 ## Meeting Minutes (Leo)
 1. What have I contributed since the last time we met?
