@@ -276,3 +276,24 @@ Support my partner with final decisions and polishing tasks leading up to the pr
 3. What am I stuck with that the team can help me with?
 
 Clarifying and dividing roles and slide responsibilities for the final project presentation.
+
+## Meeting Minutes (Amanpreet) August 05, 2025
+
+## Meeting Minutes (Leo)
+1. What have I contributed since the last time we met?
+
+Cleaned up the codebase
+
+Completed the implementation of Sprint 3 features
+
+2. What will I contribute before our next time we meet?
+
+Polish existing features
+
+Resolve remaining bugs
+
+Begin preparations for the final project presentation
+
+3. What am I stuck with that the team can help me with?
+
+Nothing to report — everything is running smoothly as we approach the final stage
