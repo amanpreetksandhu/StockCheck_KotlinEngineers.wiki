@@ -306,3 +306,26 @@ Begin preparations for the final project presentation
 3. What am I stuck with that the team can help me with?
 
 Nothing to report — everything is running smoothly as we approach the final stage
+
+## Meeting Minutes (Amanpreet) August 12, 2025
+1. What have I contributed since the last time we met?
+* Discussed about user profile page with the team member and started working on it
+
+2. What will I contribute before our next time we meet?
+* Will show the current logged in user email on the profile page and structure the profile page.
+
+3. What am I stuck with that the team can help me with?
+* There are few bugs in the application that the team needs to help with.
+
+
+
+## Meeting Minutes (Amanpreet) August 17, 2025
+1. What have I contributed since the last time we met?
+* User profile page is complete and unnecessary code removals are done.
+
+2. What will I contribute before our next time we meet?
+* Currently a lot of discussion is going on for the project presentation.
+
+3. What am I stuck with that the team can help me with?
+* Sit with the team to practice project presentation and improve the presentation ideas.
+
