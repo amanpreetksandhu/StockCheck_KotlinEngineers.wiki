@@ -1,7 +1,10 @@
 ## User Story 1: Search Locations & Inventories (by location name)
-### Brief Description: 
+### Brief Description: User have the feature of searching inventory by name and category and of searching location by location name and city.
 
-### Technical Description:
+### Technical Description: 
+Implemented a search bar on both the Locations and Inventory screens.
+Use filtering logic to check if the entered query string matches any location’s name or city, or an inventory’s name or category.
+The search is not case sensitive and updates results in real time
 
 ### Wireframe:  
 
@@ -52,9 +55,12 @@ Implement a native Android notification system to alert users of key location ev
 
 
 ## User Story 3: User logout & keep the default user signed in
-### Brief Description: 
+### Brief Description: The user can safely logout of the app and going back after logout will not take the user inside the app
 
-### Technical Description:
+### Technical Description: 
+Implemented a logout function in the authentication flow.
+Clear the stored authentication token data after user clicks logout.
+After logout, redirect the user to the login screen and clicking the back button will then result in to take the user out of the app to default screen using popUpTo(0) {inclusive = true } inside navigation.
 
 ### Wireframe:  
 
