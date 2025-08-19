@@ -329,3 +329,9 @@ Nothing to report — everything is running smoothly as we approach the final st
 3. What am I stuck with that the team can help me with?
 * Sit with the team to practice project presentation and improve the presentation ideas.
 
+## Meeting Minutes (Leo) August 19, 2025
+1. What have I contributed since the last time we met?
+Fixed all the bugs I could find throughout the app, removed unnecessary code, polished UI and ensured styling consistency, started building slides for the final presentation.
+
+
+
